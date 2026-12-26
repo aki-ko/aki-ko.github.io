@@ -20,3 +20,9 @@ function openLetter(){if(dialog.open)return;envelope.classList.add('opening');di
 function setPause(){scene.classList.toggle('paused',paused)}const motionPreference=matchMedia('(prefers-reduced-motion: reduce)'); motionPreference.addEventListener?.('change',e=>{paused=e.matches;setPause()});window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='p'&&!dialog.open&&!e.ctrlKey&&!e.metaKey){paused=!paused;setPause()}});window.addEventListener('resize',resize);resize();setPause();requestAnimationFrame(frame);
 
 if("IntersectionObserver" in window&&!motionPreference.matches){const wordObserver=new IntersectionObserver(records=>{records.forEach(record=>{if(record.isIntersecting){record.target.classList.add("arrived");wordObserver.unobserve(record.target)}})},{threshold:.15});document.querySelectorAll(".word-entry").forEach(el=>wordObserver.observe(el))}
+
+const winterPhoto=document.querySelector('#winter-photo'),winterPhotoTrigger=document.querySelector('#winter-photo-trigger');
+winterPhotoTrigger.addEventListener('click',()=>{if(!winterPhoto.open)winterPhoto.showModal()});
+winterPhoto.querySelector('.photo-close').addEventListener('click',()=>winterPhoto.close());
+winterPhoto.addEventListener('click',e=>{if(e.target===winterPhoto)winterPhoto.close()});
+winterPhoto.addEventListener('close',()=>winterPhotoTrigger.focus({preventScroll:true}));

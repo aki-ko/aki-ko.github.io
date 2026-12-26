@@ -62,3 +62,17 @@ html:has(#book-quote[open]){overflow:hidden}
 @media(max-width:650px){.quote-scroll{font-size:16.5px;padding:47px 20px 26px;line-height:2}.quote-head{margin-bottom:25px;padding-bottom:18px}}
 
 #book-quote-text p{white-space:pre-line}
+
+/* The little sheep in the editorial section hides a winter memory. */
+.words-photo-trigger{display:block;margin:0 auto 26px;background:none;border:0;padding:0;cursor:pointer;position:relative;border-radius:6px}
+.words-photo-trigger .words-sheep{margin:0;transition:transform .3s ease}
+.words-photo-trigger:hover .words-sheep,.words-photo-trigger:focus-visible .words-sheep{transform:translateY(-6px) rotate(-2deg)}
+.words-photo-trigger:focus-visible{outline:2px dashed #b8242b;outline-offset:6px}
+html:has(#winter-photo[open]){overflow:hidden}
+#winter-photo{width:min(calc(100vw - 24px),920px);max-width:none;max-height:calc(100dvh - 24px);border:0;padding:0;background:transparent;overflow:visible}
+#winter-photo::backdrop{background:#25363db5;backdrop-filter:blur(6px)}
+#winter-photo[open]{animation:reveal .4s cubic-bezier(.2,.75,.3,1)}
+.photo-frame{position:relative;border:1px solid #302c2b;background:#fbf0dc;padding:7px;border-radius:3px;box-shadow:0 20px 55px #2225;display:flex;align-items:center;justify-content:center}
+.photo-frame img{display:block;width:100%;height:auto;max-height:calc(100dvh - 40px);object-fit:contain}
+.photo-close{position:absolute;top:12px;right:12px;border:0;border-radius:50%;width:40px;height:40px;background:#fbf0dced;color:#a62b31;display:grid;place-items:center;font:28px/1 Arial,sans-serif;padding:0;cursor:pointer;box-shadow:0 2px 12px #0002}
+.photo-close:focus-visible{outline:2px solid #a62b31;outline-offset:3px}
