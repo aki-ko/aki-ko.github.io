@@ -42,3 +42,21 @@ html:has(#letter[open]){overflow:hidden}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .words-farewell{margin:30px auto 0;text-align:center;word-break:keep-all}.farewell-wish{color:#b8242b;font-size:clamp(22px,5.6vw,32px);line-height:1.55;letter-spacing:-.035em;margin:0 0 22px}.farewell-signature{color:#57433b;font-size:clamp(14px,3.7vw,18px);line-height:1.8;letter-spacing:-.025em;margin:0}
+
+/* Book excerpts: small reading cards with the same warm paper as the letter. */
+html:has(#book-quote[open]){overflow:hidden}
+#book-quote{width:min(calc(100vw - 32px),590px);max-width:none;max-height:calc(100dvh - 36px);padding:0;border:0;background:transparent;color:#352b27;overflow:visible;overscroll-behavior:contain}
+#book-quote::backdrop{background:#25363d85;backdrop-filter:blur(5px)}
+#book-quote[open]{animation:reveal .38s cubic-bezier(.2,.75,.3,1)}
+.quote-card{position:relative;border:1.5px solid #332b27;border-radius:3px;background:#fbf0dc;padding:9px;max-height:calc(100dvh - 36px);box-shadow:0 20px 55px #2224;overflow:hidden}
+.quote-card::before{content:"";position:absolute;inset:8px;border:1px solid #b8242b67;pointer-events:none;z-index:1}
+.quote-scroll{max-height:calc(100dvh - 58px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b98c7b transparent;padding:clamp(44px,8vw,62px) clamp(25px,6.6vw,54px) 36px;font-family:"Bookk Myungjo Web","AppleMyungjo","Noto Serif KR","Batang",serif;font-size:clamp(16px,3.9vw,19px);line-height:2.05;font-weight:300;font-synthesis:none;letter-spacing:-.022em;word-break:keep-all;overflow-wrap:break-word;-webkit-overflow-scrolling:touch}
+.quote-scroll:focus{outline:none}.quote-scroll:focus-visible{outline:2px solid #b8242b;outline-offset:-3px}
+.quote-head{text-align:left;margin:0 0 30px;padding:0 20px 22px 0;border-bottom:1px solid #bc766850}
+.quote-head h2{font-size:clamp(21px,5vw,28px);font-weight:700;color:#a62b31;letter-spacing:-.04em;line-height:1.45;margin:0 0 9px}
+.quote-head p{font-size:.82em;line-height:1.6;color:#76564c;margin:0}
+#book-quote-text p{margin:0 0 1.5em}
+.quote-close{position:absolute;z-index:3;top:13px;right:13px;width:42px;height:42px;border:0;border-radius:50%;background:#fbf0dc;color:#aa292e;display:grid;place-items:center;font-family:Arial,sans-serif;font-size:29px;line-height:1;cursor:pointer;padding:0}
+.quote-next{display:block;margin:28px 0 0 auto;padding:8px 0;background:transparent;border:0;border-bottom:1px solid #b8242b65;color:#a62b31;font:inherit;font-size:.82em;cursor:pointer}
+.quote-close:focus-visible,.quote-next:focus-visible{outline:2px solid #b8242b;outline-offset:3px}
+@media(max-width:650px){.quote-scroll{font-size:16.5px;padding:47px 20px 26px;line-height:2}.quote-head{margin-bottom:25px;padding-bottom:18px}}
