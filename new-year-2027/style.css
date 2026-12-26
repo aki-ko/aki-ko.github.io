@@ -9,3 +9,34 @@
 .letter-scroll{font-family:"Cafe24 Danjunghae","AppleMyungjo","Noto Serif KR","Batang",serif;font-weight:400;font-synthesis:none;line-height:1.9;letter-spacing:-.015em;font-size:clamp(17px,2vw,20px)}.letter-scroll h1{font-weight:400}.letter-scroll .letter-ending{font-weight:400}@media(max-width:650px){.letter-scroll{font-size:17px;line-height:1.9;letter-spacing:-.02em}}
 
 .cover-type{font-family:"Cafe24 Danjunghae",Georgia,serif;font-weight:400;font-style:normal;font-synthesis:none;fill:#b8242b;pointer-events:none}
+
+/* Cover signature and continued editorial page. */
+.cover-type .cover-name{fill:#e3b21e;stroke:#9b711c;stroke-width:.65;paint-order:stroke fill}
+@font-face{font-family:"Bookk Myungjo Web";src:url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302@1.0/BookkMyungjo-Lt.woff2") format("woff2");font-style:normal;font-weight:300;font-display:swap}
+@font-face{font-family:"Bookk Myungjo Web";src:url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302@1.0/BookkMyungjo-Bd.woff2") format("woff2");font-style:normal;font-weight:700;font-display:swap}
+.letter-scroll{font-family:"Bookk Myungjo Web","AppleMyungjo","Noto Serif KR","Batang",serif;font-weight:300;font-synthesis:none;line-height:2;letter-spacing:-.025em;font-size:clamp(17px,2vw,19px)}.letter-scroll h1{font-weight:700}.letter-scroll .letter-ending{font-weight:300}
+html,body{height:auto;min-height:100%;overflow:visible;overflow-x:clip}
+html{scroll-behavior:smooth}
+html:has(#letter[open]){overflow:hidden}
+.scroll-cue{position:absolute;z-index:5;bottom:max(8px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:40px;height:34px;display:grid;place-items:center;color:#9b3234}
+.scroll-cue span{display:block;width:12px;height:12px;border-bottom:2px solid currentColor;border-right:2px solid currentColor;transform:translateY(-3px) rotate(45deg)}
+.scroll-cue:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#sheep-words{background:#f9eddb;color:#392d2a;font-family:"Cafe24 Danjunghae","AppleMyungjo","Noto Serif KR",serif;font-weight:400;padding:clamp(58px,9vw,105px) 22px clamp(48px,8vw,90px);position:relative;isolation:isolate}
+#sheep-words::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.14;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");mix-blend-mode:multiply}
+.words-inner{max-width:780px;margin:0 auto;text-align:center}
+.words-sheep{width:clamp(116px,27vw,190px);height:auto;display:block;margin:0 auto 26px}
+.words-intro h2{font-size:clamp(25px,5.8vw,43px);line-height:1.3;letter-spacing:-.035em;color:#b8242b;font-weight:400;margin:0 0 16px;word-break:keep-all}
+.words-intro p{font-size:clamp(16px,3.8vw,19px);line-height:1.85;margin:0;word-break:keep-all;letter-spacing:-.025em}
+.mobile-break{display:none}
+.word-grid{list-style:none;padding:clamp(50px,9vw,78px) 0 0;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));row-gap:clamp(42px,7.5vw,70px);column-gap:clamp(12px,5vw,48px)}
+.word-entry{display:flex;flex-direction:column;align-items:center;min-width:0;padding:0 2px}
+.word-entry:last-child{grid-column:1/-1}
+.word-glyph{display:block;width:clamp(73px,21vw,118px);height:auto;aspect-ratio:1;margin:0 auto 15px;overflow:visible}
+.word-entry h3{font-size:clamp(17px,4.5vw,24px);font-weight:400;letter-spacing:-.025em;margin:0 0 8px;color:#a42b32}
+.word-entry p{font-size:clamp(13px,3.5vw,17px);line-height:1.65;letter-spacing:-.03em;word-break:keep-all;overflow-wrap:anywhere;margin:0;color:#57433b}
+.words-sleep{display:block;width:clamp(112px,26vw,160px);height:auto;margin:clamp(55px,10vw,100px) auto 0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.word-entry.arrived{animation:word-arrive .65s ease-out both}
+@keyframes word-arrive{from{opacity:.35;transform:translateY(13px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){.letter-scroll{font-size:17px;line-height:2;letter-spacing:-.025em}.mobile-break{display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
