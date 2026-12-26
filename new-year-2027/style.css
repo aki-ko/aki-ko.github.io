@@ -7,3 +7,5 @@
 /* Cafe24 Danjunghae v2.0 © Cafe24 Corp., SIL OFL 1.1; bundled original webfont. */
 @font-face{font-family:"Cafe24 Danjunghae";src:url("./assets/fonts/Cafe24Danjunghae-v2.0.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
 .letter-scroll{font-family:"Cafe24 Danjunghae","AppleMyungjo","Noto Serif KR","Batang",serif;font-weight:400;font-synthesis:none;line-height:1.9;letter-spacing:-.015em;font-size:clamp(17px,2vw,20px)}.letter-scroll h1{font-weight:400}.letter-scroll .letter-ending{font-weight:400}@media(max-width:650px){.letter-scroll{font-size:17px;line-height:1.9;letter-spacing:-.02em}}
+
+.cover-type{font-family:"Cafe24 Danjunghae",Georgia,serif;font-weight:400;font-style:normal;font-synthesis:none;fill:#b8242b;pointer-events:none}
