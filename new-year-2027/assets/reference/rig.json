@@ -1,0 +1,1212 @@
+{
+  "canvas": [
+    1536,
+    1024
+  ],
+  "groups": {
+    "fly": [
+      118,
+      106,
+      586,
+      344
+    ],
+    "walk": [
+      93,
+      631,
+      368,
+      360
+    ],
+    "peek": [
+      826,
+      243,
+      252,
+      232
+    ],
+    "sleep": [
+      1027,
+      695,
+      378,
+      239
+    ],
+    "tree": [
+      1305,
+      388,
+      266,
+      286
+    ],
+    "tree_left": [
+      -110,
+      348,
+      280,
+      315
+    ],
+    "tree_middle": [
+      83,
+      398,
+      229,
+      281
+    ],
+    "props": null,
+    "decor": null,
+    "snow": [
+      -15,
+      575,
+      1565,
+      465
+    ]
+  },
+  "parts": [
+    {
+      "group": "fly",
+      "id": "rear_far",
+      "name": "fly__rear_far",
+      "viewBox": [
+        265,
+        325,
+        119,
+        124
+      ],
+      "pivot": [
+        338,
+        345
+      ],
+      "file": "parts/fly__rear_far.svg"
+    },
+    {
+      "group": "fly",
+      "id": "rear_near",
+      "name": "fly__rear_near",
+      "viewBox": [
+        228,
+        308,
+        130,
+        110
+      ],
+      "pivot": [
+        321,
+        336
+      ],
+      "file": "parts/fly__rear_near.svg"
+    },
+    {
+      "group": "fly",
+      "id": "front_far",
+      "name": "fly__front_far",
+      "viewBox": [
+        555,
+        233,
+        151,
+        64
+      ],
+      "pivot": [
+        568,
+        269
+      ],
+      "file": "parts/fly__front_far.svg"
+    },
+    {
+      "group": "fly",
+      "id": "front_near",
+      "name": "fly__front_near",
+      "viewBox": [
+        540,
+        267,
+        125,
+        75
+      ],
+      "pivot": [
+        557,
+        290
+      ],
+      "file": "parts/fly__front_near.svg"
+    },
+    {
+      "group": "fly",
+      "id": "tail",
+      "name": "fly__tail",
+      "viewBox": [
+        267,
+        217,
+        82,
+        87
+      ],
+      "pivot": [
+        335,
+        261
+      ],
+      "file": "parts/fly__tail.svg"
+    },
+    {
+      "group": "fly",
+      "id": "body",
+      "name": "fly__body",
+      "viewBox": [
+        299,
+        207,
+        287,
+        168
+      ],
+      "pivot": [
+        457,
+        291
+      ],
+      "file": "parts/fly__body.svg"
+    },
+    {
+      "group": "fly",
+      "id": "face",
+      "name": "fly__face",
+      "viewBox": [
+        587,
+        134,
+        119,
+        76
+      ],
+      "pivot": [
+        614,
+        183
+      ],
+      "file": "parts/fly__face.svg"
+    },
+    {
+      "group": "fly",
+      "id": "head_wool",
+      "name": "fly__head_wool",
+      "viewBox": [
+        506,
+        105,
+        152,
+        133
+      ],
+      "pivot": [
+        559,
+        205
+      ],
+      "file": "parts/fly__head_wool.svg"
+    },
+    {
+      "group": "fly",
+      "id": "ear",
+      "name": "fly__ear",
+      "viewBox": [
+        508,
+        104,
+        70,
+        54
+      ],
+      "pivot": [
+        566,
+        147
+      ],
+      "file": "parts/fly__ear.svg"
+    },
+    {
+      "group": "fly",
+      "id": "eye",
+      "name": "fly__eye",
+      "viewBox": [
+        638,
+        161,
+        17,
+        17
+      ],
+      "pivot": [
+        646,
+        169
+      ],
+      "file": "parts/fly__eye.svg"
+    },
+    {
+      "group": "fly",
+      "id": "mouth",
+      "name": "fly__mouth",
+      "viewBox": [
+        665,
+        161,
+        34,
+        20
+      ],
+      "pivot": [
+        681,
+        170
+      ],
+      "file": "parts/fly__mouth.svg"
+    },
+    {
+      "group": "fly",
+      "id": "scarf",
+      "name": "fly__scarf",
+      "viewBox": [
+        118,
+        122,
+        497,
+        144
+      ],
+      "pivot": [
+        556,
+        231
+      ],
+      "file": "parts/fly__scarf.svg"
+    },
+    {
+      "group": "walk",
+      "id": "rear_far",
+      "name": "walk__rear_far",
+      "viewBox": [
+        162,
+        875,
+        91,
+        114
+      ],
+      "pivot": [
+        215,
+        899
+      ],
+      "file": "parts/walk__rear_far.svg"
+    },
+    {
+      "group": "walk",
+      "id": "rear_near",
+      "name": "walk__rear_near",
+      "viewBox": [
+        93,
+        858,
+        135,
+        90
+      ],
+      "pivot": [
+        193,
+        878
+      ],
+      "file": "parts/walk__rear_near.svg"
+    },
+    {
+      "group": "walk",
+      "id": "front_far",
+      "name": "walk__front_far",
+      "viewBox": [
+        365,
+        869,
+        65,
+        104
+      ],
+      "pivot": [
+        389,
+        889
+      ],
+      "file": "parts/walk__front_far.svg"
+    },
+    {
+      "group": "walk",
+      "id": "front_near",
+      "name": "walk__front_near",
+      "viewBox": [
+        353,
+        878,
+        101,
+        107
+      ],
+      "pivot": [
+        382,
+        903
+      ],
+      "file": "parts/walk__front_near.svg"
+    },
+    {
+      "group": "walk",
+      "id": "body",
+      "name": "walk__body",
+      "viewBox": [
+        160,
+        701,
+        294,
+        225
+      ],
+      "pivot": [
+        307,
+        837
+      ],
+      "file": "parts/walk__body.svg"
+    },
+    {
+      "group": "walk",
+      "id": "face",
+      "name": "walk__face",
+      "viewBox": [
+        373,
+        637,
+        91,
+        89
+      ],
+      "pivot": [
+        399,
+        686
+      ],
+      "file": "parts/walk__face.svg"
+    },
+    {
+      "group": "walk",
+      "id": "head_wool",
+      "name": "walk__head_wool",
+      "viewBox": [
+        299,
+        632,
+        108,
+        139
+      ],
+      "pivot": [
+        353,
+        727
+      ],
+      "file": "parts/walk__head_wool.svg"
+    },
+    {
+      "group": "walk",
+      "id": "eye",
+      "name": "walk__eye",
+      "viewBox": [
+        406,
+        677,
+        14,
+        17
+      ],
+      "pivot": [
+        413,
+        685
+      ],
+      "file": "parts/walk__eye.svg"
+    },
+    {
+      "group": "walk",
+      "id": "mouth",
+      "name": "walk__mouth",
+      "viewBox": [
+        433,
+        659,
+        27,
+        23
+      ],
+      "pivot": [
+        448,
+        672
+      ],
+      "file": "parts/walk__mouth.svg"
+    },
+    {
+      "group": "walk",
+      "id": "bow_tails",
+      "name": "walk__bow_tails",
+      "viewBox": [
+        273,
+        770,
+        146,
+        103
+      ],
+      "pivot": [
+        358,
+        777
+      ],
+      "file": "parts/walk__bow_tails.svg"
+    },
+    {
+      "group": "walk",
+      "id": "bow_loops",
+      "name": "walk__bow_loops",
+      "viewBox": [
+        285,
+        741,
+        137,
+        58
+      ],
+      "pivot": [
+        358,
+        775
+      ],
+      "file": "parts/walk__bow_loops.svg"
+    },
+    {
+      "group": "walk",
+      "id": "bow_knot",
+      "name": "walk__bow_knot",
+      "viewBox": [
+        342,
+        762,
+        32,
+        34
+      ],
+      "pivot": [
+        358,
+        779
+      ],
+      "file": "parts/walk__bow_knot.svg"
+    },
+    {
+      "group": "peek",
+      "id": "body",
+      "name": "peek__body",
+      "viewBox": [
+        825,
+        277,
+        251,
+        199
+      ],
+      "pivot": [
+        951,
+        394
+      ],
+      "file": "parts/peek__body.svg"
+    },
+    {
+      "group": "peek",
+      "id": "face",
+      "name": "peek__face",
+      "viewBox": [
+        915,
+        291,
+        87,
+        85
+      ],
+      "pivot": [
+        961,
+        336
+      ],
+      "file": "parts/peek__face.svg"
+    },
+    {
+      "group": "peek",
+      "id": "ear_left",
+      "name": "peek__ear_left",
+      "viewBox": [
+        849,
+        252,
+        77,
+        53
+      ],
+      "pivot": [
+        910,
+        285
+      ],
+      "file": "parts/peek__ear_left.svg"
+    },
+    {
+      "group": "peek",
+      "id": "ear_right",
+      "name": "peek__ear_right",
+      "viewBox": [
+        1009,
+        313,
+        64,
+        53
+      ],
+      "pivot": [
+        1019,
+        332
+      ],
+      "file": "parts/peek__ear_right.svg"
+    },
+    {
+      "group": "peek",
+      "id": "wool",
+      "name": "peek__wool",
+      "viewBox": [
+        898,
+        243,
+        145,
+        94
+      ],
+      "pivot": [
+        970,
+        300
+      ],
+      "file": "parts/peek__wool.svg"
+    },
+    {
+      "group": "peek",
+      "id": "eye_left",
+      "name": "peek__eye_left",
+      "viewBox": [
+        932,
+        322,
+        14,
+        15
+      ],
+      "pivot": [
+        939,
+        329
+      ],
+      "file": "parts/peek__eye_left.svg"
+    },
+    {
+      "group": "peek",
+      "id": "eye_right",
+      "name": "peek__eye_right",
+      "viewBox": [
+        964,
+        335,
+        14,
+        16
+      ],
+      "pivot": [
+        971,
+        343
+      ],
+      "file": "parts/peek__eye_right.svg"
+    },
+    {
+      "group": "peek",
+      "id": "mouth",
+      "name": "peek__mouth",
+      "viewBox": [
+        934,
+        341,
+        30,
+        32
+      ],
+      "pivot": [
+        946,
+        359
+      ],
+      "file": "parts/peek__mouth.svg"
+    },
+    {
+      "group": "peek",
+      "id": "paw_left",
+      "name": "peek__paw_left",
+      "viewBox": [
+        880,
+        371,
+        50,
+        74
+      ],
+      "pivot": [
+        904,
+        390
+      ],
+      "file": "parts/peek__paw_left.svg"
+    },
+    {
+      "group": "peek",
+      "id": "paw_right",
+      "name": "peek__paw_right",
+      "viewBox": [
+        946,
+        374,
+        65,
+        74
+      ],
+      "pivot": [
+        985,
+        392
+      ],
+      "file": "parts/peek__paw_right.svg"
+    },
+    {
+      "group": "sleep",
+      "id": "body",
+      "name": "sleep__body",
+      "viewBox": [
+        1143,
+        698,
+        260,
+        234
+      ],
+      "pivot": [
+        1270,
+        827
+      ],
+      "file": "parts/sleep__body.svg"
+    },
+    {
+      "group": "sleep",
+      "id": "face",
+      "name": "sleep__face",
+      "viewBox": [
+        1095,
+        776,
+        141,
+        123
+      ],
+      "pivot": [
+        1167,
+        837
+      ],
+      "file": "parts/sleep__face.svg"
+    },
+    {
+      "group": "sleep",
+      "id": "ear_left",
+      "name": "sleep__ear_left",
+      "viewBox": [
+        1030,
+        831,
+        85,
+        54
+      ],
+      "pivot": [
+        1100,
+        850
+      ],
+      "file": "parts/sleep__ear_left.svg"
+    },
+    {
+      "group": "sleep",
+      "id": "ear_right",
+      "name": "sleep__ear_right",
+      "viewBox": [
+        1205,
+        772,
+        78,
+        48
+      ],
+      "pivot": [
+        1218,
+        798
+      ],
+      "file": "parts/sleep__ear_right.svg"
+    },
+    {
+      "group": "sleep",
+      "id": "wool",
+      "name": "sleep__wool",
+      "viewBox": [
+        1056,
+        724,
+        190,
+        126
+      ],
+      "pivot": [
+        1162,
+        806
+      ],
+      "file": "parts/sleep__wool.svg"
+    },
+    {
+      "group": "sleep",
+      "id": "eye_left",
+      "name": "sleep__eye_left",
+      "viewBox": [
+        1133,
+        843,
+        33,
+        24
+      ],
+      "pivot": [
+        1149,
+        852
+      ],
+      "file": "parts/sleep__eye_left.svg"
+    },
+    {
+      "group": "sleep",
+      "id": "eye_right",
+      "name": "sleep__eye_right",
+      "viewBox": [
+        1189,
+        829,
+        31,
+        24
+      ],
+      "pivot": [
+        1205,
+        838
+      ],
+      "file": "parts/sleep__eye_right.svg"
+    },
+    {
+      "group": "sleep",
+      "id": "mouth",
+      "name": "sleep__mouth",
+      "viewBox": [
+        1171,
+        860,
+        32,
+        26
+      ],
+      "pivot": [
+        1191,
+        875
+      ],
+      "file": "parts/sleep__mouth.svg"
+    },
+    {
+      "group": "sleep",
+      "id": "foreleg",
+      "name": "sleep__foreleg",
+      "viewBox": [
+        1059,
+        865,
+        129,
+        61
+      ],
+      "pivot": [
+        1138,
+        892
+      ],
+      "file": "parts/sleep__foreleg.svg"
+    },
+    {
+      "group": "props",
+      "id": "envelope",
+      "name": "props__envelope",
+      "viewBox": [
+        384,
+        383,
+        762,
+        531
+      ],
+      "pivot": [
+        765,
+        650
+      ],
+      "file": "parts/props__envelope.svg"
+    },
+    {
+      "group": "props",
+      "id": "flap",
+      "name": "props__flap",
+      "viewBox": [
+        388,
+        382,
+        747,
+        292
+      ],
+      "pivot": [
+        760,
+        422
+      ],
+      "file": "parts/props__flap.svg"
+    },
+    {
+      "group": "props",
+      "id": "letter",
+      "name": "props__letter",
+      "viewBox": [
+        -5,
+        -5,
+        710,
+        510
+      ],
+      "pivot": [
+        350,
+        250
+      ],
+      "file": "parts/props__letter.svg"
+    },
+    {
+      "group": "props",
+      "id": "bow_left",
+      "name": "props__bow_left",
+      "viewBox": [
+        398,
+        365,
+        255,
+        150
+      ],
+      "pivot": [
+        643,
+        461
+      ],
+      "file": "parts/props__bow_left.svg"
+    },
+    {
+      "group": "props",
+      "id": "bow_right",
+      "name": "props__bow_right",
+      "viewBox": [
+        671,
+        349,
+        183,
+        133
+      ],
+      "pivot": [
+        679,
+        460
+      ],
+      "file": "parts/props__bow_right.svg"
+    },
+    {
+      "group": "props",
+      "id": "bow_knot",
+      "name": "props__bow_knot",
+      "viewBox": [
+        623,
+        430,
+        73,
+        68
+      ],
+      "pivot": [
+        661,
+        464
+      ],
+      "file": "parts/props__bow_knot.svg"
+    },
+    {
+      "group": "props",
+      "id": "ribbon_left",
+      "name": "props__ribbon_left",
+      "viewBox": [
+        124,
+        459,
+        522,
+        282
+      ],
+      "pivot": [
+        628,
+        472
+      ],
+      "file": "parts/props__ribbon_left.svg"
+    },
+    {
+      "group": "props",
+      "id": "ribbon_right",
+      "name": "props__ribbon_right",
+      "viewBox": [
+        684,
+        454,
+        617,
+        296
+      ],
+      "pivot": [
+        694,
+        472
+      ],
+      "file": "parts/props__ribbon_right.svg"
+    },
+    {
+      "group": "props",
+      "id": "ribbon_bottom",
+      "name": "props__ribbon_bottom",
+      "viewBox": [
+        624,
+        765,
+        906,
+        211
+      ],
+      "pivot": [
+        1040,
+        826
+      ],
+      "file": "parts/props__ribbon_bottom.svg"
+    },
+    {
+      "group": "decor",
+      "id": "star_yellow_a",
+      "name": "decor__star_yellow_a",
+      "viewBox": [
+        347,
+        41,
+        118,
+        127
+      ],
+      "pivot": [
+        406,
+        104.5
+      ],
+      "file": "parts/decor__star_yellow_a.svg"
+    },
+    {
+      "group": "decor",
+      "id": "star_yellow_b",
+      "name": "decor__star_yellow_b",
+      "viewBox": [
+        1068,
+        178,
+        122,
+        150
+      ],
+      "pivot": [
+        1129,
+        253
+      ],
+      "file": "parts/decor__star_yellow_b.svg"
+    },
+    {
+      "group": "decor",
+      "id": "star_yellow_small",
+      "name": "decor__star_yellow_small",
+      "viewBox": [
+        723,
+        760,
+        91,
+        82
+      ],
+      "pivot": [
+        768.5,
+        801
+      ],
+      "file": "parts/decor__star_yellow_small.svg"
+    },
+    {
+      "group": "decor",
+      "id": "star_pink",
+      "name": "decor__star_pink",
+      "viewBox": [
+        71,
+        254,
+        124,
+        118
+      ],
+      "pivot": [
+        133,
+        313
+      ],
+      "file": "parts/decor__star_pink.svg"
+    },
+    {
+      "group": "decor",
+      "id": "shooting_star",
+      "name": "decor__shooting_star",
+      "viewBox": [
+        711,
+        15,
+        367,
+        241
+      ],
+      "pivot": [
+        986,
+        108
+      ],
+      "file": "parts/decor__shooting_star.svg"
+    },
+    {
+      "group": "decor",
+      "id": "star_cream",
+      "name": "decor__star_cream",
+      "viewBox": [
+        1164,
+        265,
+        281,
+        243
+      ],
+      "pivot": [
+        1304.5,
+        386.5
+      ],
+      "file": "parts/decor__star_cream.svg"
+    },
+    {
+      "group": "decor",
+      "id": "moon",
+      "name": "decor__moon",
+      "viewBox": [
+        1233,
+        65,
+        158,
+        158
+      ],
+      "pivot": [
+        1312,
+        144
+      ],
+      "file": "parts/decor__moon.svg"
+    },
+    {
+      "group": "decor",
+      "id": "snow_dot",
+      "name": "decor__snow_dot",
+      "viewBox": [
+        0,
+        0,
+        36,
+        36
+      ],
+      "pivot": [
+        18,
+        18
+      ],
+      "file": "parts/decor__snow_dot.svg"
+    },
+    {
+      "group": "tree",
+      "id": "green_base",
+      "name": "tree__green_base",
+      "viewBox": [
+        1313,
+        389,
+        261,
+        283
+      ],
+      "pivot": [
+        1440,
+        641
+      ],
+      "file": "parts/tree__green_base.svg"
+    },
+    {
+      "group": "tree",
+      "id": "snow_top",
+      "name": "tree__snow_top",
+      "viewBox": [
+        1387,
+        389,
+        127,
+        106
+      ],
+      "pivot": [
+        1450.5,
+        442
+      ],
+      "file": "parts/tree__snow_top.svg"
+    },
+    {
+      "group": "tree",
+      "id": "snow_mid",
+      "name": "tree__snow_mid",
+      "viewBox": [
+        1350,
+        489,
+        191,
+        88
+      ],
+      "pivot": [
+        1445.5,
+        533
+      ],
+      "file": "parts/tree__snow_mid.svg"
+    },
+    {
+      "group": "tree",
+      "id": "snow_low",
+      "name": "tree__snow_low",
+      "viewBox": [
+        1307,
+        558,
+        137,
+        73
+      ],
+      "pivot": [
+        1375.5,
+        594.5
+      ],
+      "file": "parts/tree__snow_low.svg"
+    },
+    {
+      "group": "tree_left",
+      "id": "green_base",
+      "name": "tree_left__green_base",
+      "viewBox": [
+        -108,
+        349,
+        272,
+        312
+      ],
+      "pivot": [
+        16,
+        642
+      ],
+      "file": "parts/tree_left__green_base.svg"
+    },
+    {
+      "group": "tree_left",
+      "id": "snow_top",
+      "name": "tree_left__snow_top",
+      "viewBox": [
+        -81,
+        348,
+        192,
+        116
+      ],
+      "pivot": [
+        15,
+        406
+      ],
+      "file": "parts/tree_left__snow_top.svg"
+    },
+    {
+      "group": "tree_left",
+      "id": "snow_mid",
+      "name": "tree_left__snow_mid",
+      "viewBox": [
+        -92,
+        462,
+        252,
+        123
+      ],
+      "pivot": [
+        34,
+        523.5
+      ],
+      "file": "parts/tree_left__snow_mid.svg"
+    },
+    {
+      "group": "tree_middle",
+      "id": "green_base",
+      "name": "tree_middle__green_base",
+      "viewBox": [
+        83,
+        405,
+        225,
+        271
+      ],
+      "pivot": [
+        184,
+        646
+      ],
+      "file": "parts/tree_middle__green_base.svg"
+    },
+    {
+      "group": "tree_middle",
+      "id": "snow_top",
+      "name": "tree_middle__snow_top",
+      "viewBox": [
+        114,
+        399,
+        143,
+        111
+      ],
+      "pivot": [
+        185.5,
+        454.5
+      ],
+      "file": "parts/tree_middle__snow_top.svg"
+    },
+    {
+      "group": "tree_middle",
+      "id": "snow_mid",
+      "name": "tree_middle__snow_mid",
+      "viewBox": [
+        162,
+        507,
+        128,
+        70
+      ],
+      "pivot": [
+        226,
+        542
+      ],
+      "file": "parts/tree_middle__snow_mid.svg"
+    },
+    {
+      "group": "snow",
+      "id": "bank_back",
+      "name": "snow__bank_back",
+      "viewBox": [
+        -15,
+        575,
+        1565,
+        465
+      ],
+      "pivot": [
+        767.5,
+        807.5
+      ],
+      "file": "parts/snow__bank_back.svg"
+    },
+    {
+      "group": "snow",
+      "id": "bank_front",
+      "name": "snow__bank_front",
+      "viewBox": [
+        -15,
+        773,
+        1565,
+        267
+      ],
+      "pivot": [
+        767.5,
+        906.5
+      ],
+      "file": "parts/snow__bank_front.svg"
+    }
+  ]
+}
