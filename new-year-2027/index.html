@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#b4ced7">
+<meta name="description" content="눈 내리는 설원에서 붉은 양이 전하는 2027년의 작은 편지.">
+<meta property="og:title" content="2027 — A Little Winter Wish">
+<meta property="og:description" content="좋은 일들이 당신에게 소복이 쌓이기를.">
+<title>2027 — A Little Winter Wish</title>
+<link rel="icon" type="image/svg+xml" href="./assets/Red_Sheep_assembled.svg">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./script.js"></script>
+</head>
+<body>
+<main id="scene" class="scene" aria-label="2027년 인터랙티브 연하장">
+  <div class="frame" aria-hidden="true"></div>
+  <canvas id="snow-back" aria-hidden="true"></canvas>
+  <div class="topline">
+    <span>THE YEAR OF THE RED SHEEP</span>
+    <button id="motion-toggle" class="motion-toggle" type="button" aria-pressed="false" aria-label="움직임 일시정지"><span class="pause-icon" aria-hidden="true"></span><span id="motion-label">Pause</span></button>
+  </div>
+  <header class="hero">
+    <p>GOOD THINGS ARE ON THEIR WAY</p>
+    <h1>20<span class="year-star" aria-hidden="true">✳</span>27</h1>
+    <p class="hero-note">눈처럼 소복이, 행복이 다가오는 새해</p>
+  </header>
+  <svg class="hills" viewBox="0 0 1440 480" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#dbe4e1" d="M0 155Q184 71 385 171T772 151T1132 112Q1280 92 1440 165V480H0Z"/>
+    <path fill="#e9e9df" d="M0 245Q205 170 405 258T814 218T1202 213Q1358 167 1440 207V480H0Z"/>
+    <path fill="#f5efe3" d="M0 326Q212 257 482 313T944 320T1440 285V480H0Z"/>
+    <path d="M0 245Q205 170 405 258T814 218T1202 213Q1358 167 1440 207M0 326Q212 257 482 313T944 320T1440 285" stroke="#a8b9ba" opacity=".65" stroke-width="1" fill="none"/>
+    <path d="M47 368q108 -24 171 -10m858 6q119 -42 237 -16M678 412q45 -7 96 -6" fill="none" stroke="#c9cbc1" stroke-width="1.4" stroke-linecap="round" opacity=".75"/>
+  </svg>
+  <div class="decorations" aria-hidden="true">
+    <span class="spark s1">✳</span><span class="spark s2">✦</span><span class="spark s3">✧</span><span class="spark s4">✦</span><span class="spark s5">✳</span>
+  </div>
+  <div id="flock-back" class="flock back" aria-label="설원에서 뛰노는 양"></div>
+  <section class="greeting" aria-label="연하장">
+    <button class="envelope" id="open-letter" type="button" aria-label="편지 열기" aria-haspopup="dialog" aria-controls="letter-dialog">
+      <span class="envelope-inner" aria-hidden="true">
+        <span class="env-topline">POST FOR A HAPPY NEW YEAR</span>
+        <span class="stamp"><span class="stamp-mark">✳</span><span>2027</span></span>
+        <span class="env-message">A little<br><em>Winter Wish.</em></span>
+        <span class="env-to">TO YOU, WITH LOVE.</span>
+        <span class="env-flap"></span>
+        <span class="seal">✳</span>
+      </span>
+      <span class="open-hint"><span class="hint-dot">●</span> 편지를 열어보세요 <span class="hint-arrow">↗</span></span>
+    </button>
+  </section>
+  <div id="flock-front" class="flock front" aria-label="설원에서 뛰노는 양"></div>
+  <canvas id="snow-front" aria-hidden="true"></canvas>
+  <footer><span>2027.01.01</span><span>HAPPY NEW YEAR</span></footer>
+  <div class="paper-grain" aria-hidden="true"></div>
+</main>
+<dialog id="letter-dialog" class="letter-dialog" aria-labelledby="letter-title">
+  <article class="letter-paper">
+    <button id="close-letter" type="button" class="close-letter" aria-label="편지 닫기">×</button>
+    <div class="letter-border"></div>
+    <span class="letter-kicker">A LITTLE WISH FOR YOU</span>
+    <img class="letter-sheep" src="./assets/Red_Sheep_assembled.svg" alt="붉은 뿔과 별을 지닌 분홍색 양">
+    <h2 id="letter-title">Happy<br><em>New Year!</em></h2>
+    <div class="letter-copy">
+      <p>새해에는 좋은 일들이<br>당신에게 소복이 쌓이기를.</p>
+      <p>마음껏 웃고, 가볍게 뛰어오르고,<br>언제나 다정한 마음으로<br>가고 싶은 곳에 무사히 닿기를.</p>
+      <p>행복이 폴짝 뛰어오는<br>2027년이 되기를 바라요.</p>
+    </div>
+    <span class="letter-sign">With love, 2027</span>
+    <button class="share-letter" id="share-letter" type="button">연하장 공유하기 <span aria-hidden="true">↗</span></button>
+    <p id="share-status" role="status" class="share-status"></p>
+  </article>
+</dialog>
+<template id="sheep-template">
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1240" viewBox="0 0 420 310"><g id="01_tail" transform="translate(69 118) scale(1.15)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M17 15Q1 4 2 19Q1 35 17 30Q23 28 25 24" fill="#F6CDD5"/></g><g id="02_leg_rear_far" transform="translate(132 186) scale(1.33)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M0 0L13 0L7 20L17 37L4 40L-5 20Z" fill="#F6CDD5"/></g><g id="03_leg_front_far" transform="translate(235 186) scale(1.33)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M0 0L13 0L7 20L17 37L4 40L-5 20Z" fill="#F6CDD5"/></g><g id="04_leg_rear_near" transform="translate(104 190) scale(1.43)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M0 0L13 0L7 20L17 37L4 40L-5 20Z" fill="#F6CDD5"/></g><g id="05_leg_front_near" transform="translate(206 190) scale(1.43)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M0 0L13 0L7 20L17 37L4 40L-5 20Z" fill="#F6CDD5"/></g><g id="06_body" transform="translate(70 86) scale(1.9)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M15 38Q0 20 20 15Q30 -2 45 10Q64 -2 77 12Q98 4 105 24Q125 32 108 53Q90 69 57 60Q20 69 15 38Z" fill="#F6CDD5"/></g><g id="07_star_left" transform="translate(70 86) scale(1.9)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M33 20L37 30L48 31L40 39L43 50L33 44L23 50L26 39L18 31L29 30Z" fill="#FFF34A"/></g><g id="08_star_right" transform="translate(70 86) scale(1.9)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M86 22L91 31L101 33L94 39L96 48L86 44L77 48L79 39L72 33L82 31Z" fill="#FFF34A"/></g><g id="09_horn" transform="translate(240 85) scale(1.6)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M10 22Q2 0 23 0Q39 0 39 17Q38 29 25 27Q18 23 24 16" fill="#E62129"/></g><g id="10_head" transform="translate(240 85) scale(1.6)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M20 24Q37 7 54 25L65 44Q66 59 45 61Q24 59 20 42Z" fill="#F6CDD5"/></g><g id="11_ear" transform="translate(240 85) scale(1.6)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M29 22L15 15L15 30Z" fill="#F6CDD5"/></g><g id="12_eye" transform="translate(240 85) scale(1.6)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="48" cy="32" rx="5" ry="8" fill="#A4C5D5"/></g><g id="13_ribbon_tails" transform="translate(267 160) scale(0.78)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M30 20L12 51L29 44L38 55L40 20L60 46L63 30Z" fill="#E62129"/></g><g id="14_ribbon_loops" transform="translate(267 160) scale(0.78)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M35 15Q0 -8 0 12Q-2 30 35 20Q62 44 69 22Q75 0 35 15Z" fill="#E62129"/></g><g id="15_ribbon_knot" transform="translate(267 160) scale(0.78)" stroke="#292929" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><circle cx="35" cy="18" r="7" fill="#E62129"/></g></svg></template>
+</body>
+</html>
