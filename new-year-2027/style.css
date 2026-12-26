@@ -60,3 +60,5 @@ html:has(#book-quote[open]){overflow:hidden}
 .quote-next{display:block;margin:28px 0 0 auto;padding:8px 0;background:transparent;border:0;border-bottom:1px solid #b8242b65;color:#a62b31;font:inherit;font-size:.82em;cursor:pointer}
 .quote-close:focus-visible,.quote-next:focus-visible{outline:2px solid #b8242b;outline-offset:3px}
 @media(max-width:650px){.quote-scroll{font-size:16.5px;padding:47px 20px 26px;line-height:2}.quote-head{margin-bottom:25px;padding-bottom:18px}}
+
+#book-quote-text p{white-space:pre-line}
